@@ -1,1 +1,1 @@
-# Leen-dental
+# Leen-dental.
